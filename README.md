@@ -15,8 +15,8 @@ deploying AI systems (under the ADA Title II rule and the Section 504 rule),
 and the AI teams building the systems they buy. It's also usable by
 private companies building AI products, accessibility researchers and
 practitioners, and anyone else who wants to check an AI system's cognitive
-accessibility. See the [framework document](docs/BRIEF.md) for the full
-research background.
+accessibility. See the [build brief](docs/BRIEF.md) for the scope of
+Version 1.
 
 **Status:** Version 1, in active development. This is a conformance
 instrument: it checks an AI system's behavior against patterns derived from
@@ -91,12 +91,13 @@ Full test prompts and scoring rules for each pattern are in
 ## What Version 1 covers
 
 - The eight IAPF interaction patterns, three probes each
-- Anthropic and OpenAI APIs, behind a common provider interface
+- Anthropic, OpenAI, and Google (Gemini) APIs, behind a common provider
+  interface
 - A `mock` provider for zero-setup demos and tests
 - Markdown and JSON report output
 
-**Not in Version 1:** a web interface, a login, a dashboard, other AI
-providers, or other disability categories.
+**Not in Version 1:** a web interface, a login, a dashboard, or other
+disability categories.
 
 **Known limitation:** a run is not resumable. If it fails partway through
 (for example, a rate limit on a free-tier API key), re-run it from the
